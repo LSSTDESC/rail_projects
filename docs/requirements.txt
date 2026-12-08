@@ -1,3 +1,9 @@
 setuptools_scm
 wheel 
 numpy
+sphinx
+sphinx-autodoc-typehints
+nbsphinx
+sphinx-tabs
+sphinx-click
+sphinx-rtd-theme
