@@ -5,7 +5,7 @@ while also quickly testing many analysis variants with slight configuration
 modifications.
 """
 
-from . import library, name_utils
+from . import library, name_utils, _version
 from .project import RailFlavor, RailProject
 
 __all__ = ["library", "name_utils", "RailFlavor", "RailProject"]
